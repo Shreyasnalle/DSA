@@ -59,7 +59,7 @@ func searching(head *Node, target int) bool {
 func main() {
 	arr := []int{10, 20, 30, 40, 50}
 	head := arraytolinkedlist(arr)
-	fmt.Print("Linked list: ")
+	fmt.Print("Original Linked list: ")
 	traverse(head)
 	fmt.Println("Lenght:", length(head))
 	target:= 30
@@ -68,4 +68,21 @@ func main() {
 	} else {
 		fmt.Println(target, "not found in the linked list")
 	}
+
+	// delete the first node
+	head = removeHead(head)
+	fmt.Print("After deleting first node: ")
+	traverse(head)
+	// delete the last node
+	head = removeTail(head)
+	fmt.Print("After deleting last node: ")
+	traverse(head)
+	// delete node containing target value
+	head = removenthposition(head, 2)
+	fmt.Print("After deleting 2nd position: ")
+	traverse(head)
+	// delete node containing target value
+	head = removetarget(head, 50)
+	fmt.Print("After deleting target 50: ")
+	traverse(head)
 }
