@@ -53,7 +53,7 @@ func removenth(head *Nodz, n int) *Nodz {
 	return head
 }
 
-func removetarget(head *Nodz, target int) *Nodz {
+func removingtarget(head *Nodz, target int) *Nodz {
 	current := head 
 	for current != nil {
 		if current.data == target {
